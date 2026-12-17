@@ -2,6 +2,8 @@
 
 Website of the Ontology Engineering Group (OEG) of Universidad Politécnica de Madrid, in Spanish (`/es/`) and English (`/en/`).
 
+The website is available at [https://oeg-upm.github.io/website/](https://oeg-upm.github.io/website/)
+
 It is a static site. A small Node script builds it from CSV files and Markdown texts, with no framework and no database. The result in `dist/` is plain HTML, CSS and a little JavaScript, ready for any web server or for GitHub Pages.
 
 ## Sections
@@ -86,42 +88,7 @@ npm run serve
 
 The site is then at http://localhost:8107/. `npm run check-links` checks every internal link and image of the built site.
 
-## Code
 
-- `lib/content.mjs` reads and checks the CSV and Markdown files.
-- `lib/site.mjs` defines the pages, routes and interface texts in both languages.
-- `lib/sections.mjs` and `lib/kit.mjs` hold the markup of the inner pages, lists, publications and filters.
-- `src/templates.mjs` holds the page layout and the home page; `src/styles.css` holds the styles.
-- `client/oeg.js` handles search filters, the mobile menu and closing offers after their deadline.
-- `scripts/` holds the validator, the local server and the link checker.
-
-The colours are those of the OEG logo: blue `#236cb5`, red `#ee2c31`, and `#c4161c` for red text, which needs more contrast on white.
-
-## Publishing on GitHub Pages
-
-`.github/workflows/pages.yml` publishes the site on GitHub Pages. It runs:
-
-- on every push to `master` (or `main`);
-- by hand, from the **Actions** tab;
-- every day at 05:00 UTC, so that offers close when their deadline passes.
-
-Each run:
-
-1. installs the dependencies (`npm ci`);
-2. validates the data;
-3. builds the site with the right prefix: `/<repository>/` for a project site, `/` for `<user>.github.io` or a custom domain;
-4. checks every internal link;
-5. publishes `dist/`.
-
-The first time, set **Settings › Pages › Build and deployment › Source** to **GitHub Actions**. `node_modules/` and `dist/` are not committed (`.gitignore`).
-
-To try the same build locally:
-
-```bash
-npm ci
-npm run build -- --base=/website/
-npm run check-links -- --base=/website/
-```
 
 ## Where the content comes from
 
