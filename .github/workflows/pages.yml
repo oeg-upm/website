@@ -1,0 +1,60 @@
+# Builds the site and publishes it on GitHub Pages.
+# Runs on every push to master (or main), by hand (Actions › "Publish on GitHub Pages" › Run workflow),
+# and every day at 05:00 UTC so that offers whose deadline has passed are shown as closed.
+name: Publish on GitHub Pages
+
+on:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+  schedule:
+    - cron: '0 5 * * *'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      # base_path is "/<repository>" for a project site, and "" for <user>.github.io or a custom domain
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Validate and build
+        run: npm run build -- --base=${{ steps.pages.outputs.base_path }}/
+
+      - name: Check internal links
+        run: npm run check-links -- --base=${{ steps.pages.outputs.base_path }}/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

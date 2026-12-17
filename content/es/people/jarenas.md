@@ -1,0 +1,3 @@
+Julián Arenas Guerrero es Profesor Ayundate en la Universidad Politécnica de Madrid (UPM). Es doctor en Informática por la Universidad Politécnica de Madrid (2025) y graduado en Ingeniería Informática por la Universidad Complutense de Madrid (2019) y completó un Máster Universitario en Inteligencia Artificial en la Universidad Politécnica de Madrid (2020). Anteriormente ha trabajado como Científico de Datos en GMV Innovating Solutions.
+
+Es miembro del Ontology Engineering Group desde principios de 2020. Sus principales áreas de interés se centran en los Grafos de Conocimiento, la Integración de Datos y la Web Semántica.

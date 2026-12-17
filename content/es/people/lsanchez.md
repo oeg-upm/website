@@ -1,0 +1,3 @@
+Lucía es una estudiante de doctorado en el Ontology Engineering Group. Estudió el Grado de Bioquímica con especialización en bioinformática, título que obtuvo en la Universidad Autónoma de Madrid en 2021. Completó el Máster Universitario en Biología Computacional en la Universidad Politécnica de Madrid en 2022.
+
+Desde enero de 2022 forma parte del Ontology Engineering Group (OEG), donde realizó su trabajo de fin de máster enfocado en la anotación de textos clínicos en español con entidades y relaciones semánticas. Actualmente se encuentra realizando su tesis doctoral enfocada en la Gobernanza de Ontologías y de Datos.

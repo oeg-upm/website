@@ -1,0 +1,13 @@
+---
+summary: >-
+  Nos complace anunciar la octava Escuela de Verano sobre Ingeniería Ontológica y Web Semántica (SSSW 2011).
+  La exitosa e innovadora serie de escuelas de verano se inició en 2003 y es, a día de hoy, un evento
+  consolidado dentro de la comunidad científica y un modelo a seguir para otras iniciativas. Presentada por
+  investigadores líderes en sus áreas de investigación, entre ellos Asunción Gómez-Pérez y Óscar Corcho,
+  representa una oportunidad para que estudiantes de postgrado se doten de los conocimientos teóricos,
+  prácticos y colaborativos necesarios para hacer frente a los desafíos implícitos en la comprensión y
+  aplicación de tecnologías semánticas. Para garantizar una estrecha relación entre tutores y alumnos, el
+  número de participantes se limita a 50.
+---
+
+Nos complace anunciar la octava Escuela de Verano sobre Ingeniería Ontológica y Web Semántica (SSSW 2011). La exitosa e innovadora serie de escuelas de verano se inició en 2003 y es, a día de hoy, un evento consolidado dentro de la comunidad científica y un modelo a seguir para otras iniciativas. Presentada por investigadores líderes en sus áreas de investigación, entre ellos Asunción Gómez-Pérez y Óscar Corcho, representa una oportunidad para que estudiantes de postgrado se doten de los conocimientos teóricos, prácticos y colaborativos necesarios para hacer frente a los desafíos implícitos en la comprensión y aplicación de tecnologías semánticas. Para garantizar una estrecha relación entre tutores y alumnos, el número de participantes se limita a 50.

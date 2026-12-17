@@ -1,0 +1,15 @@
+id,category,label_es,label_en,url,image
+github,social,GitHub,GitHub,https://github.com/oeg-upm,/images/stories/logos/logo-github.png
+linkedin,social,LinkedIn,LinkedIn,https://www.linkedin.com/company/ontologyengineeringgroup,/images/stories/logos/logo_linkedin.png
+slideshare,social,SlideShare,SlideShare,http://www.slideshare.net/search/slideshow?searchfrom=header&q=oeg-upm,/images/stories/logos/logo-slideshare.png
+twitter,social,Twitter,Twitter,https://twitter.com/search?q=oeg_upm,
+software-catalog,resource,Software Catalog,Software Catalog,https://software.oeg.fi.upm.es/,
+technology-catalogue,resource,Catálogo de tecnologías,Technology catalogue,/files/Catalogo_de_tecnologias_OEG.pdf,
+vocab,resource,vocab.linkeddata.es,vocab.linkeddata.es,http://vocab.linkeddata.es/,
+smartcity,resource,smartcity.linkeddata.es,smartcity.linkeddata.es,http://smartcity.linkeddata.es,
+oa-upm,resource,Archivo Digital UPM,UPM Digital Archive,http://oa.upm.es/,
+w3c,member,W3C,W3C,http://www.w3.org/,/images/stories/logos/w3c.png
+w3c-spain,member,W3C España,W3C Spain,http://www.w3c.es/,/images/stories/logos/w3cspain.png
+ecsa,member,ECSA,ECSA,https://ecsa.citizen-science.net/,/images/stories/logos/ecsa_member_extrasmall.jpg
+dbpedia-es,service,DBpedia en español,Spanish DBpedia,http://es.dbpedia.org,/images/stories/logos/logo-esdbpedia.png
+oops,service,OOPS!,OOPS!,http://oops.linkeddata.es/,/images/stories/logos/logooops.png

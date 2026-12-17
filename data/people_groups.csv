@@ -1,0 +1,8 @@
+id,order,label_es,label_en
+directores,1,Directores,Directors
+profesores,2,Profesores,Professors
+investigadores-doctores,3,Investigadores doctores,Postdoctoral researchers
+estudiantes-de-doctorado,4,Estudiantes de doctorado,PhD students
+estudiantes-de-master-y-grado,5,Estudiantes de máster y grado,Master's and undergraduate students
+personal-de-soporte,6,Personal de soporte,Support staff
+personal-administrativo,7,Personal administrativo,Administrative staff

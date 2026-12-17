@@ -1,0 +1,52 @@
+id,year,title,authors,number
+odemapster,2008,ODEMapster,"Barrasa Rodríguez J, Gómez Pérez A",M-005056/2008
+ecreport,2009,ecReport,"Gómez Pérez A, Corcho García O, López Cima A, Siles Rodríguez A, Villazón Terrazas BM",M-008803/2009
+ibse,2009,IBSE,"García Castro R, Gómez Pérez A",M-004546/2009
+odesew,2009,ODESeW,"López Cima A, Corcho García O, Gómez Pérez A",M-001192/2009
+geobuddies-camino-de-santiago,2009,GeoBuddies-Camino de Santiago,"Corcho García O, Gómez Pérez A, Saquicela Galarza VH, Lago Manteiga R, Lama Penín M, Sánchez Vila EM",M-000413/2009
+ontologia-de-curriculos-y-ofertas-de-emp,2009,Ontología de currículos y ofertas de empleo,"Villazón Terrazas BM, Ramírez Rodríguez J, Gómez Pérez A",M-000404/2009
+docendia,2011,DocenDIA,"Corcho O, Gómez-Pérez A, Siles A, Jimenez-Martin A, Riera R., Montes A",M-2801/2011
+geo-dsi,2011,GEO-DSI,"Ramos G, Perez-Hernandez M",M-2069/2011 y M-2073/2011
+gontt,2011,gOntt,"Gómez-Pérez A, Suárez-Figueroa MC, Muñoz-García O, Vigo M",M-6071/2011
+map4rdf,2012,Map4RDF,"Saquicela V, Vilchez-Blázquez LM, García-Delgado MA, Corcho O, Villazón-Terrazas B, Gómez Pérez A, de León A",M-002493/2012
+marimba,2012,MARiMba,"Gómez-Pérez A, Vila D, Villazón-Terrazas M",M-002489/2012
+nor2o,2012,NOR2O,"Gómez-Pérez A, Villazón-Terrazas M",M-001914/2012
+geometry2rdf,2012,Geometry2RDF,"Saquicela V, Vilchez-Blázquez LM, García-Delgado MA, Corcho O, Villazón-Terrazas B, Gómez Pérez A, de León A",M-002491/2012
+oops-ontology-pitfall-scanner,2012,OOPS! Ontology Pitfall Scanner,"Poveda Villalón M, Suárez de Figueroa Baonza MC, Gómez Pérez A",M-009445/2012
+marimba-v1-0-0,2014,MARiMba v1.0.0,"Gómez-Pérez A, Vila Suero D, Corcho O",M-7312/2014
+conditional-linked-data,2014,Conditional Linked data,"Gómez-Pérez A, Corcho O, Rodríguez-Doncel V",M-8815/2014
+rider,2016,RIDER,"Radulovic F, García-Castro R, Gómez-Pérez A",M-002699/2016
+library-aissistant,2016,Library AIssistant,"Gómez-Pérez A., Corcho O., Badenes Olmedo C",M-7342/2016
+marimba-v2-0,2017,MARiMba v2.0,"Gómez-Pérez A, Corcho O, Vila Suero D",M-002414/2017
+jupyterds-una-herramienta-para-el-aprend,2018,JupyterDS: Una herramienta para el aprendizaje experiencial en Ciencia de Datos,Manrique D; Serrano E; Amador E,M-4029/2018
+morph-rdb,2018,morph-RDB,"Priyatna F, Corcho O, Gómez-Pérez A",M-4686/2018
+mappingpedia,2018,Mappingpedia,"Priyatna F, Alobaid A, Corcho O, Gómez-Pérez A",M-4688/2018
+ld-sniffer,2018,LD-Sniffer,"Mihindukulasooriya N, García-Castro R, Gómez-Pérez A",M-6794/2018
+loupe,2018,LOUPE,"Mihindukulasooriya N, Poveda M, García-Castro R, Gómez-Pérez A",M-6795/2018
+keyq,2019,KeyQ,"Rico M, Gómez-Pérez A, Corcho O",M-007053/2019
+nlp4types,2019,NLP4Types,"Santana I, Rico M, Gómez-Pérez A",M-002491/2019
+graphless,2019,Graphless,"Santana I, Rico M, Gómez-Pérez A",M-002496/2019
+ontoology,2020,OnToology,"Alobaid A, Poveda-Villalón M, Garijo D, Santana-Pérez I, Corcho O, Gómez-Pérez A",M-001103/2020
+super-suggesting-micropoems-in-e2r,2021,SUPER (SUggesting microPoems in E2R),"Suárez-Figueroa MC, Martín A",M-001280/2021
+morph-graphql-automatic-graphql-server-g,2021,morph-GraphQL: Automatic GraphQL server generation from OBDA mappings,"Chaves-Fraga D, Priyatna F, Alobaid A, Corcho O, Gómez-Pérez A",M-001739/2021
+anotador,2021,Añotador,"Navas-Loro M, Rodríguez-Doncel V, Gómez-Pérez A",M-000922/2021
+astrea,2021,Astrea,"Cimmino A, Fernández-Izquierdo A, García-Castro R",M-001116/2021
+themis,2021,Themis,"Fernández-Izquierdo A, García-Castro R",M-001220/2021
+r4r,2021,R4R,"Badenes-Olmedo C, Yedro-Martínez F, Corcho O, Gómez-Pérez A",M-001472/2021
+widoco-a-wizard-for-documenting-ontologi,2021,WIDOCO: A WIzard for DOCumenting Ontologies,Garijo D,M-002676/2021
+vocab-linkeddata-es,2021,vocab.linkeddata.es,"Poveda-Villalón M, Garijo-Verdejo D, Corcho O, Gómez-Pérez A",M-002677/2021
+java-api-for-thing-descriptions-of-wot-j,2021,Java API for Thing Descriptions of WoT (JTD),"Cimmino A, García-Castro R",M-003948/2021
+helio,2021,HELIO,"Cimmino A, García-Castro R",M-003950/2021
+morph-kgc-scalable-knowledge-graph-const,2021,morph-KGC: Scalable Knowledge Graph Construction with [R2]RML Mappings,"Arenas-Guerrero J, Chaves-Fraga D, Corcho O, Gómez-Pérez A",M-003951/2021
+mapeathor,2021,Mapeathor,"Iglesias-Molina A, Doña D, Pozo L, Corcho O, Gómez-Pérez A",M-004150/2021
+morph-csv-enhancing-virtual-kg-access-ov,2021,morph-CSV: Enhancing virtual KG access over tabular data with RML and CSVW,"Chaves-Fraga D, Toledo J, Pozo L, Corcho O, Gómez-Pérez A",M-004151/2021
+smarterp-ia,2022,SmarTerp-IA,"Doña D, Calleja P, Alobaid A, Rico M, Corcho O, Gómez-Pérez A",M-000398/2022
+tada-tabular-data-annotator,2023,TADA-Tabular Data Annotator,"Alobaid A, Corcho O, Gómez-Pérez A",M-001920/2023
+tintorera,2023,TINTORERA,"García Castro R, Castillo Cara JM",M-002752/2023
+tintoretto,2023,TINTORETTO,"García Castro R, Castillo Cara JM",M-004873/2023
+odrl-lib,2023,ODRL-LIB,A. Cimmino y R. García Castro,M-008485/2023
+wothive,2023,WoTHive,A. Cimmino y R. García Castro,M-008486/2023
+sensefinder,2024,SenseFinder,"Blanco-Martín JA, Suárez-Figueroa MC, Diab-Lozano I",M-008833/2024
+termitup,2024,Termitup,"Martín-Chozas P, Calleja-Ibáñez P, Montiel-Ponsoda E, Rodríguez-Doncel V",09/590560.9/24
+sancus,2026,SANCUS,R. García Castro y J. Cano de Benito,M-001698/2026
+chowlk,2026,Chowlk,"R. García Castro, S. Chávez Feria, S. Carulli Pérez y M. Poveda Villalón",M-003360/2026
