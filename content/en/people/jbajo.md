@@ -1,6 +1,6 @@
 <em>Office 2105 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
 
-<img alt="jbajo" src="/images/stories/people/jbajo.jpg">Full Professor
+<img alt="jbajo" src="/images/people/jbajo.jpg">Full Professor
 
 <em>Office 2105 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
 *Telephone: +34 910672891   

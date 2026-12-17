@@ -7,23 +7,39 @@ import { UI, esc, route, navItems, openOffers, person, truncate, other, dmy } fr
 import { head, langLink, u, address, mapUrl, deadlineLabel, offerAttrs } from '../lib/kit.mjs';
 import { composePage, areaArt } from '../lib/sections.mjs';
 import { formatDate } from '../lib/content.mjs';
+import { imageSize } from '../lib/image-size.mjs';
 
 const DESIGN = 'editorial-c';
 
 export function render(page, c, ctx) {
   const { base } = ctx;
   const L = page.lang; const t = UI[L];
+  // ORCID, Google Scholar and LinkedIn (columns orcid, scholar, linkedin of data/people.csv), when the person has filled them in
+  const profileLinks = (p) => {
+    const links = [
+      p.orcid && `<a href="https://orcid.org/${esc(p.orcid)}" rel="noopener">ORCID</a>`,
+      p.scholar && `<a href="${esc(p.scholar)}" rel="noopener">Google Scholar</a>`,
+      p.linkedin && `<a href="${esc(p.linkedin)}" rel="noopener">LinkedIn</a>`,
+    ].filter(Boolean);
+    return links.length ? `<div><dt>${t.profiles}</dt><dd class="profiles">${links.join('<span aria-hidden="true"> · </span>')}</dd></div>` : '';
+  };
   const img = (src, alt = '', cls = '') => (src ? `<img${cls ? ` class="${cls}"` : ''} src="${u(base, src)}" alt="${esc(alt)}" loading="lazy" decoding="async">` : '');
 
   // ---------------------------------------------------------------- components
   const C = {
     header: (p, { kicker, lead } = {}) => `<header class="page-head">${kicker ? `<p class="kicker">${kicker}</p>` : ''}<h1>${esc(p.title)}</h1>${lead ? `<p class="dek">${esc(lead)}</p>` : ''}</header>`,
-    detailHeader: (p, { kicker, image, art, meta = [], offer } = {}) => `<header class="page-head page-head--detail">
+    // `photo` (news and events): shown large under the title when it is at least 600 px wide; smaller images (logos) stay in the box beside it
+    detailHeader: (p, { kicker, image, photo, art, meta = [], offer } = {}) => {
+      const big = photo && (imageSize(photo)?.w || 0) >= 600;
+      if (photo && !big) image = photo;
+      const lead = big ? `<figure class="lead-photo"><img src="${u(base, photo)}" alt="" width="${imageSize(photo).w}" height="${imageSize(photo).h}" decoding="async"></figure>` : '';
+      return `<header class="page-head page-head--detail">
   <div><p class="kicker">${kicker || ''}</p><h1>${esc(p.title)}</h1>${p.record?.date ? `<p class="page-head__date"><time datetime="${p.record.date}">${dmy(p.record.date)}</time></p>` : ''}
   ${offer && offer.position ? `<p class="dek">${esc(offer.position)}</p>` : ''}
   ${meta.length ? `<dl class="facts facts--inline">${meta.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>` : ''}</div>
   ${art ? `<img class="page-head__art" src="${u(base, art)}" alt="" width="120" height="120">` : image ? `<figure class="page-head__logo">${img(image, '')}</figure>` : ''}
-</header>`,
+</header>${lead}`;
+    },
     section: (title, html, { id } = {}) => `<section class="block"${id ? ` id="${id}"` : ''}><h2 class="block__title">${esc(title)}</h2>${html}</section>`,
     cards: (cards, { variant = 'default' } = {}) => `<ol class="index index--${variant}">${cards.map((k) => `<li class="index__row" data-filter-item${k.kind ? ` data-kind="${esc(k.kind)}"` : ''}>
   <div class="index__body"><h3 class="index__title"><a href="${u(base, k.url)}">${esc(k.title)}</a>${k.date ? ` <time class="index__date" datetime="${k.date}">${dmy(k.date)}</time>` : ''}${k.badge ? ` <span class="tag${k.kind === 'event' ? ' tag--event' : ''}">${esc(k.badge)}</span>` : ''}</h3>
@@ -41,7 +57,7 @@ export function render(page, c, ctx) {
   ${p.photo ? img(p.photo, `${t.photo} ${p.name}`, 'portrait') : `<span class="portrait portrait--empty" aria-hidden="true">${esc(p.initials)}</span>`}
   <div><p class="kicker"><a href="${u(base, route(L, 'people'))}">${t.titles.people}</a> · ${esc(p.group)}</p><h1>${esc(p.name)}</h1>
   ${p.role ? `<p class="dek">${esc(p.role)}${p.note ? ` · ${esc(p.note)}` : ''}</p>` : ''}
-  <dl class="facts facts--inline">${p.email ? `<div><dt>${t.email}</dt><dd><a href="mailto:${esc(p.email)}">${esc(p.email)}</a></dd></div>` : ''}${p.phone ? `<div><dt>${t.phone}</dt><dd><a href="tel:${esc(p.phone.replace(/\s+/g, ''))}">${esc(p.phone)}</a></dd></div>` : ''}${p.office ? `<div><dt>${t.office}</dt><dd>${esc(p.office)}</dd></div>` : ''}</dl></div>
+  <dl class="facts facts--inline">${p.email ? `<div><dt>${t.email}</dt><dd><a href="mailto:${esc(p.email)}">${esc(p.email)}</a></dd></div>` : ''}${p.phone ? `<div><dt>${t.phone}</dt><dd><a href="tel:${esc(p.phone.replace(/\s+/g, ''))}">${esc(p.phone)}</a></dd></div>` : ''}${p.office ? `<div><dt>${t.office}</dt><dd>${esc(p.office)}</dd></div>` : ''}${profileLinks(p)}</dl></div>
 </header>`,
     offer: (o) => `<article class="offer"${offerAttrs(o)}>
   <p class="offer__status"><span data-open-label data-closed-text="${t.closed}">${t.openPosition}</span>${o.deadline ? ` · ${deadlineLabel(o, L)}` : ''}</p>
@@ -76,7 +92,9 @@ export function render(page, c, ctx) {
   function home(p) {
     const h = c.pages.home?.[L]?.data || {};
     const offers = openOffers(c, L);
-    const team = c.people.filter((x) => x.photo).slice(0, 8).map((x) => person(c, x, L));
+    // people listed in `team_hide:` of content/{lang}/pages/home.md keep their People page but are not among the front-page photos
+    const hide = new Set(h.team_hide || []);
+    const team = c.people.filter((x) => x.photo && !hide.has(x.id)).slice(0, 8).map((x) => person(c, x, L));
     // the projects shown are chosen in content/{lang}/pages/home.md (`projects:`), so that each language shows projects described in it
     const byId = (ids) => (ids || []).map((id) => c.projects.find((x) => x.id === id)).filter(Boolean);
     const current = (h.projects ? byId(h.projects) : c.projects.filter((x) => x.status === 'active' && x.has(L))).slice(0, 3);

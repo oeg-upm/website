@@ -2,6 +2,9 @@
 # Texts of the home page of the four proposals. Everything here comes from the "About OEG" page
 # (content/en/pages/about.md); if that page changes, check this one too.
 title: Ontology Engineering Group
+# People left out of the team photos on the front page (they stay in People)
+team_hide:
+  - acimmino
 # Short presentation (one or two sentences)
 intro: >-
   Research group at Universidad Politécnica de Madrid working on Ontological Engineering, the (Social)

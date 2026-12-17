@@ -1,4 +1,4 @@
-<img alt="unknown-woman" src="/images/stories/people/unknown-woman.png">Personal administrativo
+<img alt="unknown-woman" src="/images/people/unknown-woman.png">Personal administrativo
 
 <address>Despacho 6104 - Facultad de Informática</address>
 

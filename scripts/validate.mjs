@@ -46,6 +46,10 @@ export function validate(root = ROOT) {
         if (t === 'date' && !/^\d{4}-\d{2}(-\d{2})?$/.test(v)) bad('must be a date YYYY-MM-DD (or YYYY-MM when the day is unknown)');
         if (t === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) bad('is not an e-mail address');
         if (t === 'url' && !/^(https?:\/\/|\/files\/)/.test(v)) bad('must start with http://, https:// or /files/');
+        // personal profiles (people.csv): the ORCID iD alone, and the full addresses of the Google Scholar and LinkedIn profiles
+        if (t === 'orcid' && !/^(https:\/\/orcid\.org\/)?\d{4}-\d{4}-\d{4}-\d{3}[\dX]$/.test(v)) bad('must be an ORCID iD such as 0000-0002-1825-0097');
+        if (t === 'scholar' && !/^https:\/\/scholar\.google\.[a-z.]+\/citations\?(.*&)?user=[\w-]+/.test(v)) bad('must be the address of a Google Scholar profile (https://scholar.google.com/citations?user=…)');
+        if (t === 'linkedin' && !/^https:\/\/([a-z]{2,3}\.)?linkedin\.com\/in\/[^/?#\s]+\/?$/.test(v)) bad('must be the address of a LinkedIn profile (https://www.linkedin.com/in/…)');
         if (t === 'image') {
           if (!/^\/images\//.test(v)) bad('must start with /images/ (files in images/)');
           else if (!fs.existsSync(path.join(root, 'images', v.slice(8)))) bad('file not found in images/');

@@ -1,4 +1,4 @@
-<img alt="jarg" src="/images/stories/people/jarg.png">Post-Doc
+<img alt="jarg" src="/images/people/jarg.png">Post-Doc
 
 <em>Despacho 7203 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
 *Teléfono: +34 910673084  

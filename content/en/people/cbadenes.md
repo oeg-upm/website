@@ -1,6 +1,6 @@
 <em>Office 3206 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
 
-<img alt="c-badenes" src="/images/stories/people/c-badenes.png">PhD Student
+<img alt="c-badenes" src="/images/people/c-badenes.png">PhD Student
 
 <em>Office 3206 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
 *Telephone: +34 910673091  

@@ -44,6 +44,14 @@ Each kind of record is one CSV file in `data/`, with one row per record and a st
 | Fixed pages (home, about, contact, join us…) | — | `content/<lang>/pages/<id>.md` |
 | Address, e-mails, social links | `data/organization.csv`, `data/links.csv` | — |
 
+Each person can add links to their profiles in the last three columns of `data/people.csv`. Any of them can be left empty; the profile page shows only those filled in, under "Perfiles" / "Profiles".
+
+| Column | What to write | Example |
+|---|---|---|
+| `orcid` | the ORCID iD | `0000-0002-1825-0097` |
+| `scholar` | the address of the Google Scholar profile | `https://scholar.google.com/citations?user=XXXXXXXXXXXX` |
+| `linkedin` | the address of the LinkedIn profile | `https://www.linkedin.com/in/name-surname/` |
+
 Some fields are computed when the site is built:
 
 - **Projects:** a project with an `end` date is shown as current until that day.

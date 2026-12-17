@@ -1,4 +1,4 @@
-<img alt="acimmino" src="/images/stories/people/acimmino.jpg">Post-Doc
+<img alt="acimmino" src="/images/people/acimmino.jpg">Post-Doc
 
 <em>Office <em>3206 </em>- Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
 *Telephone: +34 910673091  

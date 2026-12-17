@@ -1,6 +1,6 @@
 <em>Office 2101 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
 
-<img alt="mc-suarez" src="/images/stories/people/mc-suarez.png">Associate Professor
+<img alt="mc-suarez" src="/images/people/mc-suarez.png">Associate Professor
 
 <em>Office 2113 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
 *Telephone: +34 910672913  

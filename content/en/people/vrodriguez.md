@@ -1,6 +1,6 @@
 <em>Office 3205 - Facultad de Informática<br>Boadilla del Monte, Madrid, Spain<br></em>  
 
-<img alt="vrodriguez" src="/images/stories/people/vrodriguez.png">Associate Professor
+<img alt="vrodriguez" src="/images/people/vrodriguez.png">Associate Professor
 
 <em>Office 3205 - Facultad de Informática<br>Boadilla del Monte, Madrid, Spain<br></em>  
 *Phone: +34 910672914*  
