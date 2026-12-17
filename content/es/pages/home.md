@@ -3,8 +3,7 @@
 # "Sobre el OEG" (content/es/pages/about.md); si cambia aquella, revisa también esta.
 title: Ontology Engineering Group
 # Personas que no salen entre las fotos del equipo de la portada (siguen en Personas)
-team_hide:
-  - acimmino
+team_hide: []
 # Presentación breve (una o dos frases)
 intro: >-
   Grupo de investigación de la Universidad Politécnica de Madrid en Ingeniería Ontológica, Web Semántica,
