@@ -31,7 +31,7 @@ En el contexto de estas líneas de investigación, actualmente está participand
 
 Ha participado recientemente, entre otros, en los siguientes proyectos (la lista no es exhaustiva):
 
--   [data.europa.eu](/es/projects/data-europa-eu/), servicios gestionados del portal oficial de datos abiertos de la Unión Europea.
+-   [data.europa.eu](/es/projects/data-europa-eu/), informes de investigación para la Oficina de Publicaciones de la Comisión Europea sobre el portal oficial de datos abiertos de la Unión Europea.
 -   [USAGE](/es/projects/usage/), coordinado por la UPM, sobre espacios de datos urbanos para apoyar el Pacto Verde Europeo.
 -   [FAIR-IMPACT](/es/projects/fair-impact/), que extiende la adopción de soluciones FAIR en la European Open Science Cloud.
 -   [nextProcurement](/es/projects/nextprocurement/), sobre herramientas abiertas para el análisis de datos de contratación pública.
@@ -47,13 +47,17 @@ Ha participado recientemente, entre otros, en los siguientes proyectos (la lista
 
 Algunas de las publicaciones más relevantes son:
 
--   [*"Ontological Engineering"*](http://webode.dia.fi.upm.es/ontologicalengineering/). Gómez-Pérez, A.; Fernández-López, M.; Corcho, O. Springer-Verlag. November 2003.
--   [Problem-Solving Methods for Understanding Process Executions](http://www.dia.fi.upm.es/~ocorcho/documents/CiSE2008_GomezPerezAndCorcho.pdf). Gómez-Pérez JM, Corcho O. Computing in Science and Engineering 10(3):20-25. May/June 2008
--   [Understanding Semantic-Aware Grid Middleware for e-Science](http://www.dia.fi.upm.es/~ocorcho/documents/CAI2008_AlperEtAl.pdf). Alper P, Corcho O, Goble CA. Journal of Computing and Informatics 27(1):93-118. January/February 2008
--   <em><a href="http://oa.upm.es/2633/">An overview of S-OGSA: A Reference Semantic Grid Architecture</a>.</em>Corcho, Óscar and Alper, P. and Kotsiopoulos, I. and Missier, P. and Bechhofer, S. and Goble, C. (2006)  Journal of Web Semantics, 4 (2). pp. 102-115. ISSN 1570-8268
--   [*Accessing RDF(S) data resources in service-based Grid infrastructures*](http://oa.upm.es/2651/) Esteban-Gutiérrez, M. and Kojima, I. and Pahlevi, S. M. and Corcho, Óscar and Gomez-Perez, A. (2009)  Concurrency and Computation-Practice & Experience, 21 (8). pp. 1029-1051. ISSN 1532-0626
--   <em><a href="http://oa.upm.es/2664/"><em>An ActOn-based Semantic Information Service for EGEE.</em></a> </em> Xing, W. and Corcho, Óscar and Goble, C. and Dikaiakos, M. (2010)  Future Generation of Computer Systems, 26 . pp. 324-336.
--   [*Ontology Languages for the Semantic Web.*](http://oa.upm.es/2646/) Gomez-Perez, A. and Corcho, Óscar (2002) IEEE Intelligent Systems, 17 (1). pp. 54-60. ISSN 1094-7167
--   <em><a href="http://oa.upm.es/2658/"><em>A semantic portal for fund finding in the EU: Semantic upgrade, integration and publication of heterogeneous legacy data</em></a></em> Barrasa Rodríguez, Jesús and Corcho, Óscar and Gomez-Perez, A. (2006) [*.*](http://oa.upm.es/2658/) In: 10th International Conference on Knowledge-Based Intelligent Information and Engineering Systems (KES 2006), October 9-11 2006, Bournemouth, UK.
+-   *Ontological Engineering*. Gómez-Pérez A, Fernández-López M, Corcho O. Springer-Verlag, 2004.
+-   *The Data Bonanza: Improving Knowledge Discovery for Science, Engineering and Business*. Atkinson M, Baxter R, Besana P, Galea M, Parsons M, Brezany P, Corcho O, van Hemert J, Snelling D. John Wiley & Sons, 2013.
+-   Arenas-Guerrero J, Chaves-Fraga D, Toledo J, Pérez MS, Corcho O (2024). *Morph-KGC: Scalable knowledge graph materialization with mapping partitions*. Semantic Web Journal 15(1):1-20. DOI: [10.3233/SW-223135](https://doi.org/10.3233/SW-223135).
+-   Corcho O, Eriksson M, Kurowski K, Ojsteršek M, Choirat C, van de Sanden M, Coppens F (2021). *EOSC Interoperability Framework*. Informe de los grupos de trabajo FAIR y Architecture del EOSC Executive Board. Oficina de Publicaciones de la Unión Europea. DOI: [10.2777/620649](https://doi.org/10.2777/620649).
+-   Poveda-Villalón M, Espinoza-Arias P, Garijo D, Corcho O (2020). *Coming to Terms with FAIR Ontologies*. EKAW 2020, LNCS 12387, pp. 255-270. DOI: [10.1007/978-3-030-61244-3_18](https://doi.org/10.1007/978-3-030-61244-3_18).
+-   Chaves-Fraga D, Priyatna F, Cimmino A, Toledo J, Ruckhaus E, Corcho O (2020). *GTFS-Madrid-Bench: A benchmark for virtual knowledge graph access in the transport domain*. Journal of Web Semantics 65:100596. DOI: [10.1016/j.websem.2020.100596](https://doi.org/10.1016/j.websem.2020.100596).
+-   Garijo D, Alper P, Belhajjame K, Corcho O, Gil Y, Goble C (2014). *Common motifs in scientific workflows: An empirical analysis*. Future Generation Computer Systems 36:338-351.
+-   Priyatna F, Corcho O, Sequeda J (2014). *Formalisation and experiences of R2RML-based SPARQL to SQL query translation using morph*. 23rd International Conference on World Wide Web (WWW 2014), pp. 479-490.
+-   Buil-Aranda C, Arenas M, Corcho O, Polleres A (2013). *Federating queries in SPARQL 1.1: Syntax, semantics and evaluation*. Journal of Web Semantics 18(1):1-17.
+-   Compton M, Barnaghi P, Bermudez L, García-Castro R, Corcho O, Cox S, Graybeal J, Hauswirth M, Henson C, Herzog A, Huang V, Janowicz K, Kelsey WD, Le Phuoc D, Lefort L, Leggieri M, Neuhaus H, Nikolov A, Page K, Passant A, Sheth A, Taylor K (2012). *The SSN ontology of the W3C semantic sensor network incubator group*. Journal of Web Semantics 17:25-32.
+-   Buil-Aranda C, Arenas M, Corcho O (2011). *Semantics and optimization of the SPARQL 1.1 federation extension*. ESWC 2011, pp. 1-15. Premio al mejor artículo de investigación.
+-   Calbimonte JP, Corcho O, Gray AJ (2010). *Enabling ontology-based access to streaming data sources*. ISWC 2010, pp. 96-111. Springer.
 
 Para consultar la lista completa de publicaciones, consulte el siguiente [enlace](http://oa.upm.es/cgi/search/advanced?screen=Public%3A%3AEPrintSearch&title_merge=ALL&title=&creators_name_merge=ALL&creators_name=Corcho&contributors_name_merge=ALL&contributors_name=&_fulltext__merge=ALL&_fulltext_=&abstract_merge=ALL&abstract=&keywords_merge=ALL&keywords=&subjects_merge=ALL&editors_name_merge=ALL&editors_name=&refereed=EITHER&publication_merge=ALL&publication=&date=&satisfyall=ALL&order=-date%2Fcreators_name%2Ftitle&_action_search=Search).
