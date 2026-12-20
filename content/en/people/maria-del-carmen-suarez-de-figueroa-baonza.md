@@ -1,13 +1,13 @@
-<em>Office 2101 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
+<em>Office 2101 - ETSI Informáticos<br>Boadilla del Monte, Madrid, España<br></em>  
 
 <img alt="mc-suarez" src="/images/people/mc-suarez.png">Associate Professor
 
-<em>Office 2113 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
+<em>Office 2113 - ETSI Informáticos<br>Boadilla del Monte, Madrid, España<br></em>  
 *Telephone: +34 910672913  
 Fax: +34 913524819*  
 E-mail: [mcsuarez@fi.upm.es](mailto:mcsuarez@fi.upm.es)
 
-<p><b>PhD. Mari Carmen Suárez-Figueroa</b> is a teaching assistant at the Departamento de Inteligencia Artificial, Facultad de Informática, Universidad Politécnica de Madrid (Artificial Intelligence Department, School of Computer Science, <a href="http://www.upm.es">UPM</a>). She is also a senior researcher at the Ontology Engineering Group (OEG).</p>
+<p><b>PhD. Mari Carmen Suárez-Figueroa</b> is a teaching assistant at the Departamento de Inteligencia Artificial, ETSI Informáticos, Universidad Politécnica de Madrid (Artificial Intelligence Department, School of Computer Science, <a href="http://www.upm.es">UPM</a>). She is also a senior researcher at the Ontology Engineering Group (OEG).</p>
 
 <p>She graduated in Computer Science from UPM in 2001. She got the PhD in Artificial Intelligence in UPM in June 2010. She has received an Outstanding Award granted by the Commission on Graduate Doctorate from the UPM.</p>
 

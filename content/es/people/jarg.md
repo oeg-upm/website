@@ -1,6 +1,6 @@
 <img alt="jarg" src="/images/people/jarg.png">Post-Doc
 
-<em>Despacho 7203 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
+<em>Despacho 7203 - ETSI Informáticos<br>Boadilla del Monte, Madrid, España<br></em>  
 *Teléfono: +34 910673084  
 E-mail: [jarg@fi.upm.es](mailto:jarg@fi.upm.es)*
 

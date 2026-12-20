@@ -1,4 +1,4 @@
-<em>Office 6104 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
+<em>Office 6104 - ETSI Informáticos<br>Boadilla del Monte, Madrid, España<br></em>  
 
 José Ángel Ramos Gargantilla is a member of Ontological Engineering Group (OEG) at UPM. He graduated in Computer Science from UPM (2001) and , currently, is a PhD student at UPM in Artificial Inteligent Department.
 

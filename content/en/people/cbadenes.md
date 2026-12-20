@@ -1,8 +1,8 @@
-<em>Office 3206 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
+<em>Office 3206 - ETSI Informáticos<br>Boadilla del Monte, Madrid, España<br></em>  
 
 <img alt="c-badenes" src="/images/people/c-badenes.png">PhD Student
 
-<em>Office 3206 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
+<em>Office 3206 - ETSI Informáticos<br>Boadilla del Monte, Madrid, España<br></em>  
 *Telephone: +34 910673091  
 Fax: +34 913524819*  
 E-mail: [cbadenes@fi.upm.es](mailto:cbadenes@fi.upm.es)
