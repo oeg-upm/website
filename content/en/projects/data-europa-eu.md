@@ -5,10 +5,12 @@ summary: >-
 
 [data.europa.eu](https://data.europa.eu) is the official open data portal of the European Union, managed by the Publications Office of the European Commission. It gathers the metadata of data published by European institutions and by the national open data portals of European countries, and it also offers training, materials and studies on the publication and reuse of open data.
 
-In this project, the Ontology Engineering Group (OEG) at Universidad Politécnica de Madrid has worked on the production of research reports for the Publications Office of the European Commission. These reports address topics such as principles and recommendations to make the portal's data more reusable, the relationship between data.europa.eu and the common European data spaces, the inclusion of citizen-generated data, the assessment of the value of data and other assets in the portal, the impact of open data, and the homogenisation of high-value datasets.
+In this project, the Ontology Engineering Group (OEG) at Universidad Politécnica de Madrid has worked on the production of research reports for the Publications Office of the European Commission. These reports address topics such as principles and recommendations to make the portal's data more reusable, the relationship between data.europa.eu and the common European data spaces, the inclusion of citizen-generated data, the assessment of the value of data and other assets in the portal, the impact of open data, the open data needs of researchers and academics, and the homogenisation of high-value datasets and public transport data.
 
 <h2>Research reports</h2>
 
+- Corredor Páez KA, Soleimani Kourani D, Corcho O, Simperl E. [Report on public transport data: availability and homogenisation needs](https://data.europa.eu/doi/10.2830/9105423). August 2026. DOI: 10.2830/9105423.
+- Corcho O. [Open data needs for researchers and academics](https://data.europa.eu/doi/10.2830/603563). July 2024. DOI: 10.2830/603563.
 - Corcho O, Sánchez-González L, Simperl E. [Report on Data Homogenisation for High-value Datasets](https://data.europa.eu/en/doc/report-data-homogenisation-high-value-datasets). November 2023. DOI: 10.2830/446704.
 - Corcho O, Jiménez-Blanco J, Simperl E. [data.europa.eu and Citizen generated Data. Identification of other types of citizen-generated data](https://data.europa.eu/doi/10.2830/95762). May 2023. DOI: 10.2830/95762.
 - Corcho O, Alobaid A, Amador E. [Assessment of the value of data and other types of assets in data.europa.eu](https://data.europa.eu/doi/10.2830/192960). April 2023. DOI: 10.2830/192960.
