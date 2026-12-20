@@ -9,5 +9,3 @@ summary: "Plataforma integral de búsqueda y tramitación de fondos públicos pa
 - **Duración:** 2024
 - **Investigador principal en el OEG:** [Óscar Corcho García](/es/people/ocorcho/)
 - **Entidades participantes:** Digital Funding and Innovation (adjudicatario), Universidad Politécnica de Madrid (subcontratada)
-
-*Datos del CV de Óscar Corcho (noviembre de 2026).*

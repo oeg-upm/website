@@ -9,5 +9,3 @@ summary: "Semantic and analytical services for the smart management of large key
 - **Duration:** 2024–2027
 - **Principal investigator at OEG:** [Óscar Corcho García](/en/people/ocorcho/)
 - **Participants:** JOT Internet Media España SL (coordinator), Universidad Politécnica de Madrid
-
-*Data from Óscar Corcho's CV (November 2026).*

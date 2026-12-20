@@ -9,5 +9,3 @@ summary: "Hub de Innovación Digital en Inteligencia Artificial y Robótica para
 - **Duración:** 2021–2023
 - **Participación del OEG:** [Óscar Corcho García](/es/people/ocorcho/)
 - **Entidades participantes:** Universidad Politécnica de Madrid
-
-*Datos del CV de Óscar Corcho (noviembre de 2026).*

@@ -10,5 +10,3 @@ summary: "Open Research Object Hub: a platform for the open publication of resea
 - **Duration:** 1 January 2015 to 31 December 2015
 - **Principal investigator at OEG:** [Óscar Corcho García](/en/people/ocorcho/)
 - **Participants:** Universidad Politécnica de Madrid
-
-*Data from Óscar Corcho's CV (November 2026).*

@@ -9,5 +9,3 @@ summary: "Digital Innovation Hub on Artificial Intelligence and Robotics for the
 - **Duration:** 2021–2023
 - **OEG participation:** [Óscar Corcho García](/en/people/ocorcho/)
 - **Participants:** Universidad Politécnica de Madrid
-
-*Data from Óscar Corcho's CV (November 2026).*

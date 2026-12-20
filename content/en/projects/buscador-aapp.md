@@ -10,5 +10,3 @@ summary: "Development of a smart search engine for public administration informa
 - **Duration:** 1 September 2008 to 28 February 2009
 - **Principal investigator at OEG:** [Asunción Gómez Pérez](/en/people/asun/)
 - **Participants:** iSOCO, 11811 Nueva Información Telefónica, Universidad Politécnica de Madrid
-
-*Data from Óscar Corcho's CV (November 2026).*

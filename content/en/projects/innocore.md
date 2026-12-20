@@ -10,5 +10,3 @@ summary: "INNOCORE: EELISA INNOvation and COmmon REsearch strategy. Funded by th
 - **Duration:** 1 June 2021 to 31 May 2024
 - **OEG participation:** [Óscar Corcho García](/en/people/ocorcho/)
 - **Participants:** Universidad Politécnica de Madrid (coordinator), Budapest University of Technology and Economics, École Nationale des Ponts et Chaussées, Chimie ParisTech, among others
-
-*Data from Óscar Corcho's CV (November 2026).*

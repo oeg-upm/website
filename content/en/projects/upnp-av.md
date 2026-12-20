@@ -10,5 +10,3 @@ summary: "Ubiquity of UPnP-based audio/video services. Funded by the Spanish Min
 - **Duration:** 1 September 2008 to 30 June 2010
 - **Principal investigator at OEG:** [Óscar Corcho García](/en/people/ocorcho/)
 - **Participants:** Telefónica I+D, iSOCO, Universidad Politécnica de Madrid
-
-*Data from Óscar Corcho's CV (November 2026).*
