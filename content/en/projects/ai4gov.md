@@ -7,7 +7,7 @@ AI4Gov (*Master on AI for Public Services*) was an EU project funded by the Euro
 
 Its goal was to train public- and private-sector professionals in the design, deployment and governance of artificial intelligence solutions for public services. The first three editions of the programme, between 2021 and 2024, trained almost 120 professionals from around 50 countries: civil servants, industry professionals, consultants and staff of European and international institutions.
 
-The project was instrumental in creating the **joint master's degree of Universidad Politécnica de Madrid and Politecnico di Milano in Artificial Intelligence for Public Services (AI4Gov)**, which has continued after the end of the project and has already run at least six editions. It is a 60 ECTS programme, taught in English and mainly online, built around projects in multidisciplinary groups. More information on the [master's website](https://www.ai4gov-hub.eu/master/).
+The project was instrumental in creating the **joint master's degree of Universidad Politécnica de Madrid and Politecnico di Milano in Artificial Intelligence for Public Services (AI4Gov)**, which has continued after the end of the project and has already run at least six editions. It is a 60 ECTS programme, taught in English and mainly online, built around projects in multidisciplinary groups. More information on the [master's website](https://ai4gov-master.eu).
 
 <h2>Recognition and results</h2>
 
