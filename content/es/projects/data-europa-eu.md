@@ -5,7 +5,9 @@ summary: >-
 
 [data.europa.eu](https://data.europa.eu) es el portal oficial de datos abiertos de la Unión Europea, gestionado por la Oficina de Publicaciones de la Comisión Europea. Reúne los metadatos de los datos publicados por las instituciones europeas y por los portales nacionales de datos abiertos de los países europeos, y ofrece además formación, materiales y estudios sobre la publicación y reutilización de datos abiertos.
 
-En este proyecto, el Grupo de Ingeniería Ontológica (OEG) de la Universidad Politécnica de Madrid ha trabajado en la elaboración de informes de investigación para la Oficina de Publicaciones de la Comisión Europea. Estos informes abordan temas como los principios y recomendaciones para hacer más reutilizables los datos del portal, la relación de data.europa.eu con los espacios comunes europeos de datos, la incorporación de datos generados por la ciudadanía, la evaluación del valor de los datos y otros activos del portal, el impacto de los datos abiertos, las necesidades de datos abiertos de investigadores y académicos, y la homogeneización de los conjuntos de datos de alto valor y de los datos de transporte público.
+En este proyecto, el Grupo de Ingeniería Ontológica (OEG) de la Universidad Politécnica de Madrid trabajó entre 2021 y 2026 en la elaboración de informes de investigación para la Oficina de Publicaciones de la Comisión Europea. Estos informes abordan temas como los principios y recomendaciones para hacer más reutilizables los datos del portal, la relación de data.europa.eu con los espacios comunes europeos de datos, la incorporación de datos generados por la ciudadanía, la evaluación del valor de los datos y otros activos del portal, el impacto de los datos abiertos, las necesidades de datos abiertos de investigadores y académicos, y la homogeneización de los conjuntos de datos de alto valor y de los datos de transporte público.
+
+**Duración:** del 21 de junio de 2021 al 1 de diciembre de 2026 (proyecto finalizado).
 
 <h2>Informes de investigación</h2>
 

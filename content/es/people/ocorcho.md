@@ -31,7 +31,7 @@ En el contexto de estas líneas de investigación, actualmente está participand
 
 Ha participado recientemente, entre otros, en los siguientes proyectos (la lista no es exhaustiva):
 
--   [data.europa.eu](/es/projects/data-europa-eu/), servicios gestionados del portal oficial de datos abiertos de la Unión Europea.
+-   [data.europa.eu](/es/projects/data-europa-eu/), informes de investigación para la Oficina de Publicaciones de la Comisión Europea sobre el portal oficial de datos abiertos de la Unión Europea.
 -   [USAGE](/es/projects/usage/), coordinado por la UPM, sobre espacios de datos urbanos para apoyar el Pacto Verde Europeo.
 -   [FAIR-IMPACT](/es/projects/fair-impact/), que extiende la adopción de soluciones FAIR en la European Open Science Cloud.
 -   [nextProcurement](/es/projects/nextprocurement/), sobre herramientas abiertas para el análisis de datos de contratación pública.

@@ -31,7 +31,7 @@ Oscar is currently participating in the following R&D projects:
 
 He has recently participated, among others, in the following projects (this is not an exhaustive list):
 
--   [data.europa.eu](/en/projects/data-europa-eu/), managed services for the official open data portal of the European Union.
+-   [data.europa.eu](/en/projects/data-europa-eu/), research reports for the Publications Office of the European Commission on the official open data portal of the European Union.
 -   [USAGE](/en/projects/usage/), coordinated by UPM, on urban data spaces to support the European Green Deal.
 -   [FAIR-IMPACT](/en/projects/fair-impact/), which expands the adoption of FAIR solutions across the European Open Science Cloud.
 -   [nextProcurement](/en/projects/nextprocurement/), on open tools for the analysis of public procurement data.
