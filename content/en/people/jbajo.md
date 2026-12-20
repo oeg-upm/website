@@ -1,8 +1,8 @@
-<em>Office 2105 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
+<em>Office 2105 - ETSI Informáticos<br>Boadilla del Monte, Madrid, España<br></em>  
 
 <img alt="jbajo" src="/images/people/jbajo.jpg">Full Professor
 
-<em>Office 2105 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
+<em>Office 2105 - ETSI Informáticos<br>Boadilla del Monte, Madrid, España<br></em>  
 *Telephone: +34 910672891   
 Fax: +34 913524819*  
 E-mail: [jbajo@fi.upm.es](mailto:jbajo@fi.upm.es)

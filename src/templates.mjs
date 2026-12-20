@@ -94,12 +94,12 @@ export function render(page, c, ctx) {
     const offers = openOffers(c, L);
     // people listed in `team_hide:` of content/{lang}/pages/home.md keep their People page but are not among the front-page photos
     const hide = new Set(h.team_hide || []);
-    const team = c.people.filter((x) => x.photo && !hide.has(x.id)).slice(0, 8).map((x) => person(c, x, L));
+    const team = c.people.filter((x) => x.photo && !hide.has(x.id) && x.group !== 'antiguos-miembros').slice(0, 8).map((x) => person(c, x, L));
     // the projects shown are chosen in content/{lang}/pages/home.md (`projects:`), so that each language shows projects described in it
     const byId = (ids) => (ids || []).map((id) => c.projects.find((x) => x.id === id)).filter(Boolean);
     const current = (h.projects ? byId(h.projects) : c.projects.filter((x) => x.status === 'active' && x.has(L))).slice(0, 3);
     const active = c.projects.filter((x) => x.status === 'active').length;
-    const groups = c.groups.map((g) => ({ label: g[`label_${L}`], n: c.people.filter((x) => x.group === g.id).length })).filter((g) => g.n);
+    const groups = c.groups.filter((g) => g.id !== 'antiguos-miembros').map((g) => ({ label: g[`label_${L}`], n: c.people.filter((x) => x.group === g.id).length })).filter((g) => g.n);
     const news = c.news.filter((x) => x.kind === 'news' || x.kind === 'press-note').slice(0, 3);
     const events = c.events.slice(0, 2);
     const es = L === 'es';

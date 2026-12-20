@@ -1,8 +1,8 @@
-<em>Office 3205 - Facultad de Informática<br>Boadilla del Monte, Madrid, Spain<br></em>  
+<em>Office 3205 - ETSI Informáticos<br>Boadilla del Monte, Madrid, Spain<br></em>  
 
 <img alt="vrodriguez" src="/images/people/vrodriguez.png">Associate Professor
 
-<em>Office 3205 - Facultad de Informática<br>Boadilla del Monte, Madrid, Spain<br></em>  
+<em>Office 3205 - ETSI Informáticos<br>Boadilla del Monte, Madrid, Spain<br></em>  
 *Phone: +34 910672914*  
 E-mail: [vrodriguez@fi.upm.es](mailto:vrodriguez@fi.upm.es)
 

@@ -1,6 +1,6 @@
 <img alt="unknown-woman" src="/images/people/unknown-woman.png">Personal administrativo
 
-<address>Despacho 6104 - Facultad de Informática</address>
+<address>Despacho 6104 - ETSI Informáticos</address>
 
 <address>Boadilla del Monte, Madrid, España</address>
 

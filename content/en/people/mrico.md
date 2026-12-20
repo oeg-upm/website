@@ -1,4 +1,4 @@
-<em>Office 3206 - Facultad de Informática<br>Boadilla del Monte, Madrid, España<br></em>  
+<em>Office 3206 - ETSI Informáticos<br>Boadilla del Monte, Madrid, España<br></em>  
 
 Mariano Rico is an Associate Professor at the OEG research group, belonging to the Artificial Intelligence Department at Univ. Politécnica de Madrid. From 2004 to 2020 he was a senior researcher at OEG.
 
