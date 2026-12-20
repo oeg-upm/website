@@ -37,7 +37,7 @@ Each kind of record is one CSV file in `data/`, with one row per record and a st
 | People and groups | `data/people.csv`, `data/people_groups.csv` | `content/<lang>/people/<id>.md` |
 | Projects | `data/projects.csv` (`start`, `end`, `reference`) | `content/<lang>/projects/<id>.md` |
 | Research areas | `data/research_areas.csv` | `content/<lang>/research-areas/<id>.md` |
-| Technologies and ontologies | `data/technologies.csv`, `data/ontologies.csv` | `content/<lang>/technologies/`, `content/<lang>/ontologies/` |
+| Technologies and ontologies | `data/technologies.csv`, `data/ontologies.csv` (`status`: active, partially-active or deprecated; `website`, `repository`) | `content/<lang>/technologies/`, `content/<lang>/ontologies/` |
 | Publications | `data/publications.csv` | — |
 | Doctoral theses | `data/theses.csv` | — |
 | Software registrations | `data/software.csv` | — |
