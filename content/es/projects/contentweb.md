@@ -10,5 +10,3 @@ summary: "ContentWeb. Plataforma tecnológica para la web semántica: ontología
 - **Duración:** del 1 de noviembre de 2001 al 31 de octubre de 2003
 - **Investigadora principal en el OEG:** [Asunción Gómez Pérez](/es/people/asun/)
 - **Entidades participantes:** Universidad Politécnica de Madrid
-
-*Datos del CV de Óscar Corcho (noviembre de 2026).*

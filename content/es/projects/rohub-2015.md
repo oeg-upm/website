@@ -10,5 +10,3 @@ summary: "Open Research Object Hub: una plataforma para la publicación en abier
 - **Duración:** del 1 de enero de 2015 al 31 de diciembre de 2015
 - **Investigador principal en el OEG:** [Óscar Corcho García](/es/people/ocorcho/)
 - **Entidades participantes:** Universidad Politécnica de Madrid
-
-*Datos del CV de Óscar Corcho (noviembre de 2026).*

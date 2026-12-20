@@ -9,5 +9,3 @@ summary: "Servicios semánticos y analíticos para la gestión inteligente de gr
 - **Duración:** 2024–2027
 - **Investigador principal en el OEG:** [Óscar Corcho García](/es/people/ocorcho/)
 - **Entidades participantes:** JOT Internet Media España SL (coordinador), Universidad Politécnica de Madrid
-
-*Datos del CV de Óscar Corcho (noviembre de 2026).*

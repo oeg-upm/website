@@ -10,5 +10,3 @@ summary: "Ubicuidad de servicios de A/V basados en UPnP. Financiado por el Minis
 - **Duración:** del 1 de septiembre de 2008 al 30 de junio de 2010
 - **Investigador principal en el OEG:** [Óscar Corcho García](/es/people/ocorcho/)
 - **Entidades participantes:** Telefónica I+D, iSOCO, Universidad Politécnica de Madrid
-
-*Datos del CV de Óscar Corcho (noviembre de 2026).*

@@ -10,5 +10,3 @@ summary: "Desarrollo de un Buscador Inteligente de información de Administracio
 - **Duración:** del 1 de septiembre de 2008 al 28 de febrero de 2009
 - **Investigadora principal en el OEG:** [Asunción Gómez Pérez](/es/people/asun/)
 - **Entidades participantes:** iSOCO, 11811 Nueva Información Telefónica, Universidad Politécnica de Madrid
-
-*Datos del CV de Óscar Corcho (noviembre de 2026).*

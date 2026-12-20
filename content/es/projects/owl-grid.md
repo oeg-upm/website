@@ -10,5 +10,3 @@ summary: "Infraestructura tecnológica para la gestión y uso de ontologías imp
 - **Duración:** del 1 de enero de 2008 al 31 de diciembre de 2008
 - **Investigador principal en el OEG:** [Óscar Corcho García](/es/people/ocorcho/)
 - **Entidades participantes:** Universidad Politécnica de Madrid
-
-*Datos del CV de Óscar Corcho (noviembre de 2026).*

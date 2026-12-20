@@ -10,5 +10,3 @@ summary: "ContentWeb. Technology platform for the Semantic Web: ontologies, natu
 - **Duration:** 1 November 2001 to 31 October 2003
 - **Principal investigator at OEG:** [Asunción Gómez Pérez](/en/people/asun/)
 - **Participants:** Universidad Politécnica de Madrid
-
-*Data from Óscar Corcho's CV (November 2026).*
