@@ -106,8 +106,8 @@ The site is then at http://localhost:8107/. `npm run check-links` checks every i
   - Every news item has a date in `data/news.csv`.
   - `date_source` says how the date was found.
   - When only the year is known, the date is 1 January.
-- **Group CV (November 2026):** updates people, projects, theses, software registrations, standardization activities and the group's history. Pages that use it say so.
-- **Publications** (`source` column in `data/publications.csv`):
+- **Group CV (November 2026):** updates people, projects, theses, software registrations, standardization activities and the group's history.
+- **Publications** (`data/publications.csv`):
   - up to 2019: the UPM Digital Archive (`oa.upm.es`);
   - from 2020: the group CV, with references kept as the CV writes them;
   - from 2014: the publications that were still missing, taken from the Google Scholar profiles of the current members (December 2026), with title, authors and venue.
