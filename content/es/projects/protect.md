@@ -9,5 +9,3 @@ summary: "Protecting Personal Data Amidst Big Data Innovation (H2020-813497). Fi
 - **Entidad financiadora:** Unión Europea
 - **Duración:** del 1 de agosto de 2019 al 31 de julio de 2023
 - **Investigador principal en el OEG:** [Asunción Gómez Pérez](/es/people/asun/)
-
-*Datos del CV de grupo del OEG (noviembre de 2026).*

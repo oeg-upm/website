@@ -9,5 +9,3 @@ summary: "Integrar la estructura y carga inicial de la ontología de ATRESMEDIA 
 - **Duración:** del 12 de septiembre de 2022 al 10 de diciembre de 2022
 - **Investigador principal en el OEG:** [Daniel Garijo Verdejo](/es/people/dgarijo/)
 - **Entidades participantes:** Universidad Politécnica de Madrid
-
-*Datos del CV de grupo del OEG (noviembre de 2026).*

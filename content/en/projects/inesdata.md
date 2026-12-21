@@ -10,5 +10,3 @@ summary: "Infraestructura para la INvestigación de ESpacios de DAtos distribuid
 - **Duration:** 1 January 2023 to 30 June 2025
 - **Principal investigator at OEG:** [Elena Montiel Ponsoda](/en/people/emontiel/)
 - **Participants:** Universidad Politécnica de Madrid (OEG, GATV)
-
-*Data from the OEG group CV (November 2026).*

@@ -10,5 +10,3 @@ summary: "Intelligent Private-Public Neutral Carbon Platform. Funded by the Euro
 - **Duration:** 1 May 2025 to 31 August 2026
 - **Principal investigator at OEG:** [Óscar Corcho García](/en/people/ocorcho/)
 - **Participants:** ZARAGOZA CITY COUNCIL (ZGZ), UNIVERSIDAD POLITÉCNICA DE MADRID [UPM], GEOSPATIUM LAB SL [GEO], MUNICIPALITY OF LJUBLJANA [LJU], ENVIRODUAL DOO [ENV]
-
-*Data from the OEG group CV (November 2026).*

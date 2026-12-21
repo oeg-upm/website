@@ -9,5 +9,3 @@ summary: "Servicios de Inteligencia Artificial para la creación de un grafo de 
 - **Duración:** del 9 de octubre de 2020 al 8 de octubre de 2022
 - **Investigador principal en el OEG:** [Óscar Corcho García](/es/people/ocorcho/)
 - **Entidades participantes:** Universidad Politécnica de Madrid
-
-*Datos del CV de grupo del OEG (noviembre de 2026).*

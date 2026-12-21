@@ -10,5 +10,3 @@ summary: "Técnicas y herramientas para la gestión de grafos de conocimientos p
 - **Duration:** 1 September 2021 to 31 August 2024
 - **Principal investigator at OEG:** [Óscar Corcho García](/en/people/ocorcho/) and [Asunción Gómez Pérez](/en/people/asun/)
 - **Participants:** Universidad Politécnica de Madrid (OEG)
-
-*Data from the OEG group CV (November 2026).*

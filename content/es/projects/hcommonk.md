@@ -25,5 +25,3 @@ El proyecto HcommonK propone el desarrollo de servicios de Text Analytics en la 
 - **Duración:** del 1 de octubre de 2020 al 31 de diciembre de 2022
 - **Investigador principal en el OEG:** [Óscar Corcho García](/es/people/ocorcho/) y [Mariano Rico Almodóvar](/es/people/mrico/)
 - **Entidades participantes:** Taiger Spain, UPM
-
-*Datos del CV de grupo del OEG (noviembre de 2026).*

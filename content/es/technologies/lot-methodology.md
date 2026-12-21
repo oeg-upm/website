@@ -1,8 +1,7 @@
 ---
 summary: >-
-  LOT (Linked Open Terms) Methodology is an industrial method for developing ontologies and vocabularies. This website will provide support for following the LOT methodology in your developments.
+  La metodología LOT (Linked Open Terms) es un método de uso industrial para el desarrollo de ontologías y
+  vocabularios. Su web ofrece apoyo para seguir la metodología LOT en vuestros desarrollos.
 ---
 
-Más información en https://lot.linkeddata.es/#
-
-<br>
+Más información en [lot.linkeddata.es](https://lot.linkeddata.es/).

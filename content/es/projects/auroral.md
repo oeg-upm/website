@@ -9,5 +9,3 @@ summary: "Architecture for Unified Regional and Open digital ecosystems for Smar
 - **Entidad financiadora:** Unión Europea
 - **Duración:** del 1 de enero de 2021 al 31 de diciembre de 2024
 - **Entidades participantes:** CCDR, SINTEF, ATOS, CERTH, BOSONIT, BAVENIR, UPM, UNP, SIN, HAFEN, UMEA, Digipolis, EEE, TVRO, LuxActive, ENVIPARK, Tesori, AIGUASOL, CBC, IRRADIARE, UDEUSTO, DIGITAL SME, FEBEA, UOULU, Narvik
-
-*Datos del CV de grupo del OEG (noviembre de 2026).*

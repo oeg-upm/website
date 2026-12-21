@@ -10,5 +10,3 @@ summary: "Hacia una transición digital en Química Solar. Ciencia Abierta e Int
 - **Duration:** 1 December 2022 to 30 September 2025
 - **Principal investigator at OEG:** [Óscar Corcho García](/en/people/ocorcho/) and [Daniel Garijo Verdejo](/en/people/dgarijo/)
 - **Participants:** Fundación IMDEA Energía (C41), Univ. de Girona (C42), CIEMAT Almería (C43), Universidad Politécnica de Madrid (C44)
-
-*Data from the OEG group CV (November 2026).*

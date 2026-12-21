@@ -9,5 +9,3 @@ summary: "Curso: Datos Abiertos, Semantic Web y Linked Data. Funded by Everis In
 - **Duration:** 14 March 2022 to 17 March 2022
 - **Principal investigator at OEG:** David Chaves Fraga
 - **Participants:** Universidad Politécnica de Madrid
-
-*Data from the OEG group CV (November 2026).*

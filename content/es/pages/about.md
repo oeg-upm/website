@@ -51,8 +51,6 @@ Desde 2010 han realizado estancias en el grupo más de 35 investigadores invitad
 
 Miembros del grupo han organizado la Escuela Internacional de Verano en Ontologías y Web Semántica (Madrid, 2003–2013), han presidido el comité de programa de ESWC 2014, TIA 2013, TKE 2012, ASWC 2008, ESWC 2005 y EKAW 2002, y han sido organizadores locales de MLW 2015, TKE 2012, ESWC 2008, EKAW 2002 y JURIX 2019, además de numerosos talleres y tutoriales en ESWC, ISWC, EKAW y K-CAP.
 
-*Fuente: CV de grupo del OEG (noviembre de 2026).*
-
 En la siguiente imagen puede consultar, de una vez, la información más relevante del grupo. También se puede **descargar** en formato pdf en el [siguiente enlace](/files/pdf/poster_oeg.pdf).
 
 [<img src="/images/stories/logos/poster_oeg.png" alt="poster oeg">](/images/stories/logos/poster_oeg.png)

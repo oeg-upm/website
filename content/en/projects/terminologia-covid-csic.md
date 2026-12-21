@@ -9,5 +9,3 @@ summary: "Extracción de una terminología a partir de los textos planos sobre c
 - **Duration:** 9 March 2021 to 8 July 2021
 - **Principal investigator at OEG:** [Mariano Rico Almodóvar](/en/people/mrico/)
 - **Participants:** UPM
-
-*Data from the OEG group CV (November 2026).*

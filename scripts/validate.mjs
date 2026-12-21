@@ -50,6 +50,10 @@ export function validate(root = ROOT) {
         if (t === 'orcid' && !/^(https:\/\/orcid\.org\/)?\d{4}-\d{4}-\d{4}-\d{3}[\dX]$/.test(v)) bad('must be an ORCID iD such as 0000-0002-1825-0097');
         if (t === 'scholar' && !/^https:\/\/scholar\.google\.[a-z.]+\/citations\?(.*&)?user=[\w-]+/.test(v)) bad('must be the address of a Google Scholar profile (https://scholar.google.com/citations?user=…)');
         if (t === 'linkedin' && !/^https:\/\/([a-z]{2,3}\.)?linkedin\.com\/in\/[^/?#\s]+\/?$/.test(v)) bad('must be the address of a LinkedIn profile (https://www.linkedin.com/in/…)');
+        if (t === 'github' && !/^(https:\/\/github\.com\/)?[A-Za-z0-9][A-Za-z0-9-]{0,38}\/?$/.test(v)) bad('must be a GitHub user name, or the address of the profile (https://github.com/name)');
+        // the iMarina ID is the number at the end of the item's address in the UPM Portal Científico (…/ipublic/researcher/310706)
+        if (t === 'imarina' && !/^\d+$/.test(v)) bad('must be the iMarina ID (only digits), as in the address of the UPM Portal Científico');
+        if (t === 'areas' && !/^[a-z0-9-]+(;[a-z0-9-]+)*$/.test(v)) bad('must be research-area ids from research_areas.csv separated by ";" (e.g. semantic-web;ontological-engineering)');
         if (t === 'image') {
           if (!/^\/images\//.test(v)) bad('must start with /images/ (files in images/)');
           else if (!fs.existsSync(path.join(root, 'images', v.slice(8)))) bad('file not found in images/');
@@ -63,6 +67,12 @@ export function validate(root = ROOT) {
   }
   // references
   const groups = new Set((tables.people_groups || []).map((g) => g.id));
+  // a former member cannot also be a current one: compared by name, without accents, case or hyphens
+  const plain = (s) => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]+/g, ' ').trim();
+  const current = new Map((tables.people || []).map((p) => [plain(p.name), p.id]));
+  for (const f of tables.former_members || []) if (current.has(plain(f.name))) err('data/former_members.csv', f.__line, `${f.name} is in data/people.csv (${current.get(plain(f.name))}): remove one of the two`);
+  const areaIds = new Set((tables.research_areas || []).map((a) => a.id));
+  for (const p of tables.projects || []) for (const a of (p.areas || '').split(';').filter(Boolean)) if (!areaIds.has(a)) err('data/projects.csv', p.__line, `areas: "${a}" is not in research_areas.csv (${[...areaIds].join(', ')})`);
   for (const p of tables.people || []) if (!groups.has(p.group)) err('data/people.csv', p.__line, `group "${p.group}" is not in people_groups.csv`);
   for (const [name, folder] of Object.entries(MD_FOLDER)) {
     const ids = new Set((tables[name] || []).map((r) => r.id));

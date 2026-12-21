@@ -16,5 +16,3 @@ OEG has taken part, or takes part, in the following international standardizatio
 | Open Knowledge Foundation | Working Group on Open Data in Linguistics |
 
 Together with other institutions, the group has developed within W3C the PROV-O (provenance), SSN (sensor networks), Media Annotations and OntoLex (ontologies and linguistics) ontologies, and the guidelines of the BPMLOD group.
-
-*Source: OEG group CV (November 2026).*

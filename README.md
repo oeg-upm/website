@@ -35,6 +35,7 @@ Each kind of record is one CSV file in `data/`, with one row per record and a st
 | What | Data | Text |
 |---|---|---|
 | People and groups | `data/people.csv`, `data/people_groups.csv` | `content/<lang>/people/<id>.md` |
+| Former members (name only, listed at the end of People) | `data/former_members.csv` | — |
 | Projects | `data/projects.csv` (`start`, `end`, `reference`) | `content/<lang>/projects/<id>.md` |
 | Research areas | `data/research_areas.csv` | `content/<lang>/research-areas/<id>.md` |
 | Technologies and ontologies | `data/technologies.csv`, `data/ontologies.csv` (`status`: active, partially-active or deprecated; `website`, `repository`) | `content/<lang>/technologies/`, `content/<lang>/ontologies/` |
@@ -53,6 +54,15 @@ Each person can add links to their profiles in the last three columns of `data/p
 | `orcid` | the ORCID iD | `0000-0002-1825-0097` |
 | `scholar` | the address of the Google Scholar profile | `https://scholar.google.com/citations?user=XXXXXXXXXXXX` |
 | `linkedin` | the address of the LinkedIn profile | `https://www.linkedin.com/in/name-surname/` |
+| `github` | the GitHub user name (or the address of the profile) | `oeg-upm` |
+| `imarina` | the iMarina ID: the number at the end of the person's address in the [UPM Portal Científico](https://portalcientifico.upm.es/) | `310706` |
+
+Projects have two more columns in `data/projects.csv`:
+
+- `areas`: the research areas of the project, as ids of `data/research_areas.csv` separated by `;` (for example `semantic-web;ontological-engineering`). The project page shows them as tags, and each area page lists its projects.
+- `imarina`: the iMarina ID of the project, if it has one.
+
+`data/publications.csv` and `data/theses.csv` also have an `imarina` column for the iMarina ID of each item, when it exists.
 
 Some fields are computed when the site is built:
 

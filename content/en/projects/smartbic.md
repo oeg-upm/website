@@ -10,5 +10,3 @@ summary: "Desarrollo de tecnología para la obtención inteligente de corpus par
 - **Duration:** 7 November 2022 to 6 May 2024
 - **Principal investigator at OEG:** [Mariano Rico Almodóvar](/en/people/mrico/)
 - **Participants:** Universidad Politécnica de Madrid
-
-*Data from the OEG group CV (November 2026).*

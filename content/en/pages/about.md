@@ -49,8 +49,6 @@ Since 2010, more than 35 visiting researchers have stayed with the group, among 
 
 Group members organised the International Summer School on Ontologies and Semantic Web (Madrid, 2003–2013), chaired the programme committees of ESWC 2014, TIA 2013, TKE 2012, ASWC 2008, ESWC 2005 and EKAW 2002, and were local organisers of MLW 2015, TKE 2012, ESWC 2008, EKAW 2002 and JURIX 2019, besides many workshops and tutorials at ESWC, ISWC, EKAW and K-CAP.
 
-*Source: OEG group CV (November 2026).*
-
 In the picture below, you have an overview of the most relevant information about the group. You can **download it** in PDF format using the [following link](/files/pdf/poster_oeg.pdf).
 
 [<img src="/images/stories/logos/poster_oeg.png" alt="poster oeg">](/files/pdf/poster_oeg.pdf)

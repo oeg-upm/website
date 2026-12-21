@@ -9,5 +9,3 @@ summary: "EUH4D - Knowledge Graphs Constructions (EmployChain). Financiado por l
 - **Entidad financiadora:** Comisión Europea (Third Party de Instituto Tecnológico de Valencia)
 - **Duración:** del 1 de mayo de 2022 al 31 de enero de 2023
 - **Investigador principal en el OEG:** [Óscar Corcho García](/es/people/ocorcho/)
-
-*Datos del CV de grupo del OEG (noviembre de 2026).*

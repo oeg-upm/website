@@ -9,5 +9,3 @@ summary: "Extensión de la Ontología sobre seguros y construcción de grafo de 
 - **Duración:** del 15 de noviembre de 2021 al 14 de febrero de 2022
 - **Investigador principal en el OEG:** [María Poveda Villalón](/es/people/mpoveda/)
 - **Entidades participantes:** Universidad Politécnica de Madrid
-
-*Datos del CV de grupo del OEG (noviembre de 2026).*
