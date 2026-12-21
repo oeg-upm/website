@@ -1,16 +1,17 @@
-<em>Office 3206 - ETSI Informáticos<br>Boadilla del Monte, Madrid, España<br></em>  
+**Dr. Carlos Badenes-Olmedo** is an Associate Professor at Universidad Politécnica de Madrid (UPM), in the Department of Computer Systems at ETSISI, a researcher at the Ontology Engineering Group (OEG), and coordinator of the LINCEdu Educational Innovation Group.
 
-<img alt="c-badenes" src="/images/people/c-badenes.png">PhD Student
+**Education:** He holds a degree in Computer Science (2008), a Master's degree in Artificial Intelligence (2015), and a PhD in Artificial Intelligence with International Distinction (2021), all from Universidad Politécnica de Madrid. He has more than eight years of previous professional experience in the software industry.
 
-<em>Office 3206 - ETSI Informáticos<br>Boadilla del Monte, Madrid, España<br></em>  
-*Telephone: +34 910673091  
-Fax: +34 913524819*  
-E-mail: [cbadenes@fi.upm.es](mailto:cbadenes@fi.upm.es)
+**Research interests:** His research focuses on knowledge engineering, natural language processing, and generative artificial intelligence, with particular interest in knowledge graphs, language models, and conversational AI systems. His current research explores metacognition in artificial intelligence systems and the identification of potentially harmful behavioural patterns in human-AI interactions, particularly in educational contexts.
 
-Carlos Badenes-Olmedo is a member of Ontology Engineering Group (OEG) in Universidad Politécnica de Madrid where he finished his studies of Master in Artificial Intelligence (2015). He is a Computer Science Engineer (2006) in the same institution.
+**Publications:** He has authored 20 articles in journals indexed in Journal Citation Reports (JCR), 12 of them in the top two quartiles, as well as numerous contributions to international conferences. His scientific publications have received more than 500 citations, with an h-index of 14 in Google Scholar (December 2026). He has received national recognition for a six-year research period from CNEAI.
 
-Previously he participated as software architect in the industry in projects oriented to handle massive real-time data and Machine-to-Machine (M2M) communications for more than eight years. Also, he colaborates in the "Technology for Development and Cooperation" ([TEDECO](http://tedeco.fi.upm.es))) group as software engineer mainly oriented to data mining tasks in \*Call Detail Records\* (CDRs).
+**Research projects:** He has participated in 11 competitively funded national and international research projects, serving as principal investigator in two of them, with a combined funding allocation to UPM exceeding €500,000. He has also led applied research contracts with international institutions.
 
-His research interest is focused on the Ontology Engineering, Machine Learning, Information Retrieval, Exploratory Search and Recommender Systems.
+**Teaching and research supervision:** He teaches undergraduate and postgraduate courses in artificial intelligence, data science, and computer engineering. He has received an Excellent rating in the DOCENTIA-UPM teaching evaluation programme, supervised more than 40 Bachelor's and Master's theses, and currently co-supervises five PhD theses.
 
-For further information, please visit his personal website [http://about.me/cbadenes](https://about.me/cbadenes)
+**Knowledge transfer:** He is a co-founder of a UPM technology-based spin-off specialising in artificial intelligence and language technologies, funded through the CDTI NEOTEC programme. His knowledge transfer activities include the development of open-access software, language resources, and datasets, as well as collaboration with companies and research institutions.
+
+**International collaboration:** He has conducted a research stay at Cardiff University and regularly contributes to scientific committees, peer review activities, and the organisation of international conferences.
+
+Further information is available on his [personal website](https://carbadol.es), the [UPM Research Portal](https://portalcientifico.upm.es/es/ipublic/researcher/308607), and [Google Scholar](https://scholar.google.com/citations?user=7U87QYEAAAAJ).
