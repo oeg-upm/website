@@ -9,5 +9,3 @@ summary: "Desarrollo de marco metodológico inicial para el desarrollo de ontolo
 - **Duration:** 28 June 2021 to 30 September 2021
 - **Principal investigator at OEG:** [María Poveda Villalón](/en/people/mpoveda/)
 - **Participants:** Universidad Politécnica de Madrid, Inserta Innovación, Fundación ONCE
-
-*Data from the OEG group CV (November 2026).*

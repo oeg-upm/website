@@ -10,5 +10,3 @@ summary: "Reshaping labour force participation with Artificial Intelligence (H20
 - **Duration:** 1 May 2021 to 30 April 2025
 - **Principal investigator at OEG:** [Elena Montiel Ponsoda](/en/people/emontiel/)
 - **Participants:** KHAS, UoW, ICBE, UL, ARCELIK, JLEE, ITCL, UPM
-
-*Data from the OEG group CV (November 2026).*

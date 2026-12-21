@@ -9,5 +9,3 @@ summary: "Milestone 1. Training Sessions Knowledge Graphs (Pedido 6400011564). F
 - **Duration:** 12 December 2022 to 31 December 2022
 - **Principal investigator at OEG:** [Óscar Corcho García](/en/people/ocorcho/)
 - **Participants:** Universidad Politécnica de Madrid
-
-*Data from the OEG group CV (November 2026).*

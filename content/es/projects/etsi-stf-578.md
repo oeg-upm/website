@@ -10,5 +10,3 @@ summary: "Specification of the SAREF development framework and workflow, and dev
 - **Duración:** del 30 de septiembre de 2019 al 30 de septiembre de 2020
 - **Investigador principal en el OEG:** [Raúl García Castro](/es/people/rgarcia/)
 - **Entidades participantes:** UPM
-
-*Datos del CV de grupo del OEG (noviembre de 2026).*

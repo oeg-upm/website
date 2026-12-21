@@ -6,5 +6,3 @@ summary: "National project (CPP2023-010895)."
 
 - **Type:** National project
 - **Reference:** CPP2023-010895
-
-*Project listed in the OEG group CV (November 2026), which gives no description or dates.*

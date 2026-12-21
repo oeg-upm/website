@@ -10,5 +10,3 @@ summary: "SMARTER INTERPRETING: Seamless Management and Automation of Resources 
 - **Duración:** del 1 de enero de 2021 al 31 de diciembre de 2021
 - **Investigador principal en el OEG:** [Óscar Corcho García](/es/people/ocorcho/)
 - **Entidades participantes:** EIDOLON SL, FBK; U Bologna; UPM y Consultora de Telecomunicaciones Optiva Media SL
-
-*Datos del CV de grupo del OEG (noviembre de 2026).*

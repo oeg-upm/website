@@ -10,5 +10,3 @@ summary: "Fair Digital Objects/Research Objects Management Platform Deployment. 
 - **Duración:** del 6 de mayo de 2026 al 6 de noviembre de 2026
 - **Investigador principal en el OEG:** [Daniel Garijo Verdejo](/es/people/dgarijo/)
 - **Entidades participantes:** UPM
-
-*Datos del CV de grupo del OEG (noviembre de 2026).*

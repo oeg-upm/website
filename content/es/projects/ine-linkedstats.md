@@ -10,5 +10,3 @@ summary: "Publicación y uso de datos abiertos enlazados del Instituto Nacional 
 - **Duración:** del 12 de mayo de 2023 al 11 de mayo de 2026
 - **Investigador principal en el OEG:** [Óscar Corcho García](/es/people/ocorcho/)
 - **Entidades participantes:** Universidad Politécnica de Madrid
-
-*Datos del CV de grupo del OEG (noviembre de 2026).*

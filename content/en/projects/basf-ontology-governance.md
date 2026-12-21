@@ -9,5 +9,3 @@ summary: "Governance Model, Best Practices and Standards for BASF Ontologies. Fu
 - **Duration:** 15 September 2020 to 31 August 2022
 - **Principal investigator at OEG:** [Óscar Corcho García](/en/people/ocorcho/)
 - **Participants:** Universidad Politécnica de Madrid
-
-*Data from the OEG group CV (November 2026).*

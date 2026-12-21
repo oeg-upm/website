@@ -10,5 +10,3 @@ summary: "Sistema de Información Geográfica interoperable y semánticamente en
 - **Duración:** del 1 de diciembre de 2021 al 31 de mayo de 2024
 - **Investigador principal en el OEG:** [Óscar Corcho García](/es/people/ocorcho/) y [Asunción Gómez Pérez](/es/people/asun/)
 - **Entidades participantes:** Universidad de Coruña, Universidad Politécnica de Madrid (OEG)
-
-*Datos del CV de grupo del OEG (noviembre de 2026).*

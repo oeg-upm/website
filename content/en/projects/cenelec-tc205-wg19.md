@@ -9,5 +9,3 @@ summary: "Support the ontology work in CEN - CENELEC TC 205 WG19 (Energy managem
 - **Duration:** 1 October 2021 to 31 March 2022
 - **Principal investigator at OEG:** [Raúl García Castro](/en/people/rgarcia/)
 - **Participants:** Universidad Politécnica de Madrid
-
-*Data from the OEG group CV (November 2026).*

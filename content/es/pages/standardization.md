@@ -16,5 +16,3 @@ El OEG ha participado o participa en los siguientes comités internacionales de 
 | Open Knowledge Foundation | Working Group on Open Data in Linguistics |
 
 En colaboración con otras instituciones, el grupo ha desarrollado en el contexto del W3C las ontologías PROV-O (procedencia), SSN (redes de sensores), Media Annotations y OntoLex (ontologías y lingüística), y las guías del grupo BPMLOD.
-
-*Fuente: CV de grupo del OEG (noviembre de 2026).*

@@ -10,5 +10,3 @@ summary: "Industry adoption facilitation and oneM2M ontology alignment (STF-602)
 - **Duration:** 4 January 2021 to 9 August 2021
 - **Principal investigator at OEG:** [Raúl García Castro](/en/people/rgarcia/)
 - **Participants:** UPM
-
-*Data from the OEG group CV (November 2026).*

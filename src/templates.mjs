@@ -14,12 +14,14 @@ const DESIGN = 'editorial-c';
 export function render(page, c, ctx) {
   const { base } = ctx;
   const L = page.lang; const t = UI[L];
-  // ORCID, Google Scholar and LinkedIn (columns orcid, scholar, linkedin of data/people.csv), when the person has filled them in
+  // ORCID, Google Scholar, LinkedIn, GitHub and the UPM Portal Científico (iMarina), from the columns orcid, scholar, linkedin, github and imarina of data/people.csv, when filled in
   const profileLinks = (p) => {
     const links = [
       p.orcid && `<a href="https://orcid.org/${esc(p.orcid)}" rel="noopener">ORCID</a>`,
       p.scholar && `<a href="${esc(p.scholar)}" rel="noopener">Google Scholar</a>`,
       p.linkedin && `<a href="${esc(p.linkedin)}" rel="noopener">LinkedIn</a>`,
+      p.github && `<a href="https://github.com/${esc(p.github)}" rel="noopener">GitHub</a>`,
+      p.imarina && `<a href="https://portalcientifico.upm.es/${L}/ipublic/researcher/${esc(p.imarina)}" rel="noopener">Portal Científico UPM</a>`,
     ].filter(Boolean);
     return links.length ? `<div><dt>${t.profiles}</dt><dd class="profiles">${links.join('<span aria-hidden="true"> · </span>')}</dd></div>` : '';
   };

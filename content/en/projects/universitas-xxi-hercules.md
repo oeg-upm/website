@@ -9,5 +9,3 @@ summary: "Estudio de viabilidad para el proyecto de transformación a RDF de dat
 - **Duration:** 22 March 2021 to 16 April 2021
 - **Principal investigator at OEG:** David Chaves Fraga
 - **Participants:** Universidad Politécnica de Madrid
-
-*Data from the OEG group CV (November 2026).*

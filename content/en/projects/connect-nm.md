@@ -10,5 +10,3 @@ summary: "Coordination of the European Research Community on Nuclear Materials f
 - **Duration:** 1 October 2024 to 30 September 2029
 - **Principal investigator at OEG:** [María de los Santos Pérez Hernández](/en/people/mperez/)
 - **Participants:** Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, O.A., M.P. (en adelante “CIEMAT”), UPM
-
-*Data from the OEG group CV (November 2026).*
